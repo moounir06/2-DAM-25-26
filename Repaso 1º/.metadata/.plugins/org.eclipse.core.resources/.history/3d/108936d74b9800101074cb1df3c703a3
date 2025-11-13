@@ -1,0 +1,19 @@
+package clases;
+
+public class Artista extends  Personal {
+	
+private static final long UID = 1L;
+private String estiloMusica;
+private float cache;
+	public Artista(String dni, String nombre) {
+		super(dni, nombre);
+		
+	}
+
+	@Override
+	public int compareTo(Personal arg0) {
+		
+		return 0;
+	}
+	
+}

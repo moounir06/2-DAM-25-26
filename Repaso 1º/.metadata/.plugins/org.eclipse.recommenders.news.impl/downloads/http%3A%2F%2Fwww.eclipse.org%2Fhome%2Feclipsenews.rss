@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://newsroom.eclipse.org/">
+  <channel>
+    <title>Eclipse Announcements</title>
+    <link>https://newsroom.eclipse.org/</link>
+    <description/>
+    <language>en</language>
+    
+    <item>
+  <title>OCX 2026: Six Communities. One Shared Experience</title>
+  <link>https://newsroom.eclipse.org/news/announcements/ocx-2026-six-communities-one-shared-experience</link>
+  <description>
+&lt;span&gt;OCX 2026: Six Communities. One Shared Experience&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Natalia Loungou&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-08-28T08:43:56-04:00" title="Thursday, August 28, 2025 - 08:43"&gt;Thu, 2025-08-28 08:43&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;The global open source community will gather in&amp;nbsp;&lt;strong&gt;Brussels from 21 to 23 April 2026 for the&amp;nbsp;&lt;/strong&gt;&lt;a href="https://www.ocxconf.org/event/403bffe2-15d8-49ac-af52-e2781b7296b3/summary" rel="nofollow"&gt;&lt;strong&gt;Open Community Experience&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt; (OCX) 2026&lt;/strong&gt;. It isn’t just another conference; it’s where six open source communities collide to shape the future of software, developer tools, mobility, AI, compliance, and research. With one pass, you get access to six experiences and endless opportunities.&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;div class="field field--name-field-news-url field--type-link field--label-above"&gt;
+    &lt;div class="field--label"&gt;URL&lt;/div&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://blogs.eclipse.org/post/natalia-loungou/ocx-2026-six-communities-one-shared-experience"&gt;https://blogs.eclipse.org/post/natalia-loungou/ocx-2026-six-communities-one-sha…&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field--label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field--items"&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/community" hreflang="en"&gt;community&lt;/a&gt;&lt;/div&gt;
+          &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/open-source" hreflang="en"&gt;open source&lt;/a&gt;&lt;/div&gt;
+          &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/conference" hreflang="en"&gt;conference&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+</description>
+  <pubDate>Thu, 28 Aug 2025 12:43:56 +0000</pubDate>
+    <dc:creator>Natalia Loungou</dc:creator>
+    <guid isPermaLink="false">42738 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>Open Regulatory Compliance Working Group Welcomes New Members and Provides First Resources to Support CRA Implementation and Compliance</title>
+  <link>https://newsroom.eclipse.org/news/announcements/open-regulatory-compliance-working-group-welcomes-new-members-and-provides-first</link>
+  <description>
+&lt;span&gt;Open Regulatory Compliance Working Group Welcomes New Members and Provides First Resources to Support CRA Implementation and Compliance&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Jacob Harris&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-08-14T05:50:00-04:00" title="Thursday, August 14, 2025 - 05:50"&gt;Thu, 2025-08-14 05:50&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p dir="ltr"&gt;&lt;strong&gt;BRUSSELS – 14 August 2025 –&amp;nbsp;&lt;/strong&gt;The&amp;nbsp;&lt;a href="https://orcwg.org/" rel="nofollow"&gt;&lt;u&gt;Open Regulatory Compliance (ORC) Working Group&lt;/u&gt;&lt;/a&gt;, a pioneering initiative hosted by the Eclipse Foundation to help developers, enterprises, industries, and open source foundations navigate evolving regulatory frameworks, today announced that its first major deliverable aimed at helping organisations that rely on open source software to comply with the recently enacted&amp;nbsp;&lt;a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj" rel="nofollow"&gt;&lt;u&gt;Cyber Resilience Act&lt;/u&gt;&lt;/a&gt; (CRA) is ready for community review. In parallel, the group continues to grow rapidly, including the addition of Microsoft and Red Hat as Strategic Members, alongside ekxide, GitHub, Google, and Open Source Matters.&lt;/p&gt;
+&lt;p dir="ltr"&gt;To assist open source stakeholders in navigating evolving regulatory compliance, the ORC Working Group has prepared an&amp;nbsp;&lt;a href="https://github.com/orcwg/cra-hub/blob/main/inventory.md" rel="nofollow"&gt;&lt;u&gt;inventory of resources&lt;/u&gt;&lt;/a&gt; relevant to CRA compliance. This includes a collection of specifications, best practices, and reference materials aimed at developers, maintainers, manufacturers, and foundations that rely on open source software. In addition, the ORC has released its&amp;nbsp;&lt;a href="https://github.com/orcwg/orcwg/blob/main/cyber-resilience-sig/deliverables.md" rel="nofollow"&gt;&lt;u&gt;deliverables plan&lt;/u&gt;&lt;/a&gt;, a community-driven roadmap for additional content and materials to support the open source ecosystem as they work to meet CRA compliance obligations.&lt;/p&gt;
+&lt;p dir="ltr"&gt;“The ORC community is delivering exactly what the industry needs right now: practical resources to help organisations that rely on open source better understand and prepare for the Cyber Resilience Act,” said Mike Milinkovich, executive director of the Eclipse Foundation. “This initial inventory reflects the community’s commitment to delivering real-world resources that help companies navigate CRA requirements. It helps demystify compliance and showcases how open source stakeholders are addressing cybersecurity regulation in meaningful ways. We are proud to support this growing initiative and its mission to keep open source strong in a more regulated world.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;The CRA introduces mandatory cybersecurity and vulnerability management requirements for digital products marketed in the European Union, including software. It applies to manufacturers, software vendors, and open source software stewards, who are now expected to ensure secure development practices and transparent vulnerability handling across increasingly complex software supply chains.&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;With open source software estimated to make up as much as 96% of all commercial software (&lt;a href="https://www.library.hbs.edu/working-knowledge/open-source-software-the-nine-trillion-resource-companies-take-for-granted" rel="nofollow"&gt;&lt;u&gt;Harvard Business School, March 2024&lt;/u&gt;&lt;/a&gt;), CRA compliance presents a unique challenge for organisations that integrate open source components developed and maintained by decentralised communities. ORC’s mission is to address these challenges with practical, shared solutions that sustain open source innovation in a regulated world.&lt;/p&gt;
+&lt;p dir="ltr"&gt;Since its launch, ORC has grown to more than 50 members, including leading open source foundations and global technology companies such as Nokia, Mercedes-Benz, and now Microsoft, Red Hat,&amp;nbsp; GitHub, and Google. The working group operates under the Eclipse Foundation’s vendor-neutral governance, and benefits from the Foundation’s formal liaison status with the European Committee for Standardization (CEN), the European Committee for Electrotechnical Standardization (CENELEC), and its active participation in the European Telecommunication Standards Institute (ETSI), and the European Commission’s CRA Expert Group. This enables ORC to represent open source perspectives in regulatory and standards development discussions across Europe.&lt;/p&gt;
+&lt;p dir="ltr"&gt;The ORC Working Group invites contributors, organisations, and all stakeholders to get involved in shaping the future of open source compliance. Learn more and access the resources at&amp;nbsp;&lt;a href="https://orcwg.org/" rel="nofollow"&gt;&lt;u&gt;orcwg.org&lt;/u&gt;&lt;/a&gt; or visit the&amp;nbsp;&lt;a href="https://github.com/orcwg/cra-hub/tree/main" rel="nofollow"&gt;&lt;u&gt;CRA Hub&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Member Quotes&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Microsoft&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“The Eclipse Foundation is a key organisation in the EU working with regulators on practical resources, best practices, and open specifications that enable regulatory compliance while safeguarding the vitality of open source innovation,” said Mark Russinovich, CTO, Deputy CISO, and Technical Fellow, Microsoft Azure. “Microsoft is joining the Open Regulatory Compliance Working Group to share our experience and work with our partners and peers for the benefit of all stakeholders.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Nokia&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“Nokia is a founding strategic member of the ORC Working Group and is fully committed to supporting these initiatives. We are very happy to see the progress in bringing together a critical mass of the open source community to help navigate the various implications the Cyber Resilience Act will have on open source, and to those involved,”&amp;nbsp; said Timo Perala, Head of Open Source Service and Network Automation at Nokia and ORC co-chair. “It is with pleasure and excitement that we welcome the Inventory of Resources, the first ORC deliverable, and we look forward to the numerous planned deliverables to come.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Red Hat&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“The release of these initial resources from the ORC Working Group is a critical step forward for the open source community in addressing the complexities of the Cyber Resilience Act,” said Roman Zhukov, Security Communities Lead at Red Hat Open Source Program Office. “At Red Hat, we are committed to fostering an environment where open source innovation can thrive, and these practical tools will be invaluable for organisations navigating their compliance journeys. We believe this collaborative effort will contribute to a strong, resilient software supply chain for everyone.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;ekxide&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;"As a young company rooted in open source, being part of the ORC Working Group gives us the opportunity to collaborate with global industry leaders and take part in shaping the future of open source. We're especially proud to represent young and smaller companies and the challenges they face with the CRA," said Mathias Kraus, Co-CEO of ekxide. "We believe that open collaboration drives real innovation and we're eager to grow, share, and build alongside such a committed network."&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;GitHub&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“With the ORC Working Group, the Eclipse Foundation has pulled off the challenging task of getting the incredibly diverse open source community to speak with one voice in Brussels - and in a language that regulators can understand,” said Mike Linksvayer, VP Developer Policy at GitHub. “GitHub is joining the ORC Working Group to support its mission of making the EU Cyber Resilience Act work for open source developers and educating the community about regulatory changes."&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;About the ORC Working Group&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;The Open Regulatory Compliance Working Group (ORC WG) brings together prominent open source foundations, leading global enterprises, and industry stakeholders to address the growing impact of software regulations on open source. With over 50 members and growing, ORC develops best practices, specifications, and practical resources to help organisations navigate evolving regulatory requirements. Its initial focus is on the European Cyber Resilience Act (CRA), while supporting the long-term security, sustainability, and adoption of open source innovation worldwide. For more information, visit&amp;nbsp;&lt;a href="https://orcwg.org/" rel="nofollow"&gt;&lt;u&gt;orcwg.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;About the Eclipse Foundation&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;The Eclipse Foundation provides our global community of individuals and organisations with a business-friendly environment for open source software collaboration and innovation. We host the Eclipse IDE, Adoptium, Software Defined Vehicle, Jakarta EE, Open VSX, and over 400 open source projects, including runtimes, tools, registries, specifications, and frameworks for cloud and edge applications, IoT, AI, automotive, systems engineering, open processor designs, and many others. Headquartered in Brussels, Belgium, the Eclipse Foundation is an international non-profit association supported by over 300 members. To learn more, follow us on social media&amp;nbsp;&lt;a href="https://twitter.com/EclipseFdn" rel="nofollow"&gt;&lt;u&gt;@EclipseFdn&lt;/u&gt;&lt;/a&gt;,&amp;nbsp;&lt;a href="https://www.linkedin.com/company/34093/" rel="nofollow"&gt;&lt;u&gt;LinkedIn&lt;/u&gt;&lt;/a&gt;, or visit&amp;nbsp;&lt;a href="http://eclipse.org" rel="nofollow"&gt;&lt;u&gt;eclipse.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Third-party trademarks mentioned are the property of their respective owners.&lt;/p&gt;
+&lt;p class="text-align-center" dir="ltr"&gt;###&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Media contacts:&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;Schwartz Public Relations (Germany)&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Julia Rauch/Marita Bäumer&lt;/p&gt;
+&lt;p dir="ltr"&gt;Sendlinger Straße 42A&lt;/p&gt;
+&lt;p dir="ltr"&gt;80331 Munich&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:EclipseFoundation@schwartzpr.de" rel="nofollow"&gt;EclipseFoundation@schwartzpr.de&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;+49 (89) 211 871 -70/ -62&lt;/p&gt;
+&lt;p dir="ltr"&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;514 Media Ltd&amp;nbsp;(France, Italy, Spain)&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Benoit Simoneau&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:benoit@514-media.com" rel="nofollow"&gt;&lt;u&gt;benoit@514-media.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;M:&amp;nbsp;+44 (0) 7891 920 370&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;Nichols Communications (Global Press Contact)&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Jay Nichols&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:jay@nicholscomm.com" rel="nofollow"&gt;&lt;u&gt;jay@nicholscomm.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;+1 408-772-1551&lt;/p&gt;&lt;/div&gt;
+      </description>
+  <pubDate>Thu, 14 Aug 2025 09:50:00 +0000</pubDate>
+    <dc:creator>Jacob Harris</dc:creator>
+    <guid isPermaLink="false">42615 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>The Eclipse Foundation Launches OCCTET Project to Speed CRA Compliance</title>
+  <link>https://newsroom.eclipse.org/news/announcements/eclipse-foundation-launches-occtet-project-speed-cra-compliance</link>
+  <description>
+&lt;span&gt;The Eclipse Foundation Launches OCCTET Project to Speed CRA Compliance&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Jacob Harris&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-08-14T05:45:00-04:00" title="Thursday, August 14, 2025 - 05:45"&gt;Thu, 2025-08-14 05:45&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p dir="ltr"&gt;&lt;strong&gt;BRUSSELS – 14 August 2025 –&amp;nbsp;&lt;/strong&gt;&lt;a href="http://www.eclipse.org" rel="nofollow"&gt;&lt;u&gt;The Eclipse Foundation&lt;/u&gt;&lt;/a&gt;, one of the world’s largest open source software foundations, today announced the launch of the&amp;nbsp;&lt;a href="https://occtet.eu/" rel="nofollow"&gt;&lt;u&gt;OCCTET project&lt;/u&gt;&lt;/a&gt;, a European Commission-funded initiative aimed at helping small and medium-sized enterprises (SMEs) and open source developers navigate compliance with the&amp;nbsp;&lt;a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj" rel="nofollow"&gt;&lt;u&gt;Cyber Resilience Act&lt;/u&gt;&lt;/a&gt; (CRA).&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;The&amp;nbsp;Open Source Compliance: Comprehensive Techniques and Essential Tools (OCCTET) project brings together a consortium of industry leaders, cybersecurity experts, and open source advocates to build free, open source tools that make regulatory compliance more accessible, transparent, and cost-effective.&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“Compliance with the CRA is a multi-year journey that organisations need to prioritise now,” said Mike Milinkovich, executive director of the Eclipse Foundation. “Even companies that understand the urgency often lack the in-house expertise required to navigate this process. OCCTET is designed to make the path to compliance as easy as possible, and it complements our broader efforts to ensure the open source community has the resources it needs to thrive under this new regulatory landscape.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;The Cyber Resilience Act introduces mandatory cybersecurity requirements for all digital products, including software, sold in the EU. It applies to manufacturers, software vendors, and maintainers, requiring them to adopt secure development practices and handle vulnerabilities transparently across their entire software supply chains. The CRA entered into force as of December 2024,&amp;nbsp; and organisations now face a pressing timeline to meet the new requirements before they take effect.&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;For many SMEs, the biggest challenge is knowing where to begin. With limited resources and little in-house compliance expertise, they often find themselves overwhelmed. Open source software, now estimated to be present in as much as 96% of all commercial software (&lt;a href="https://www.library.hbs.edu/working-knowledge/open-source-software-the-nine-trillion-resource-companies-take-for-granted" rel="nofollow"&gt;&lt;u&gt;Harvard Business School, March 2025&lt;/u&gt;&lt;/a&gt;), further complicates compliance efforts, as it is typically developed and maintained by decentralised communities rather than controlled by a single vendor.&lt;/p&gt;
+&lt;p dir="ltr"&gt;OCCTET addresses these challenges by delivering open, collaborative solutions that reduce the complexity and cost of CRA compliance, allowing SMEs to focus on innovation without sacrificing security.&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;The OCCTET toolkit will provide a comprehensive suite of resources tailored to the needs of SMEs, including:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li dir="ltr"&gt;CRA Compliance Checklist&lt;/li&gt;
+&lt;li dir="ltr"&gt;Conformity Assessment Specifications&lt;/li&gt;
+&lt;li dir="ltr"&gt;Automated Evaluation Methods and Tools&lt;/li&gt;
+&lt;li dir="ltr"&gt;A Federated Database platform for publishing OSS component assessments, allowing contributions from multiple stakeholders&lt;/li&gt;
+&lt;li dir="ltr"&gt;Inventories of Automatic Dependency Analysis Tools&lt;/li&gt;
+&lt;li dir="ltr"&gt;A Reporting Tool for generating documentation and evidence&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p dir="ltr"&gt;Full details on the toolkit, participating organisations, and how to get involved can be found at&amp;nbsp;&lt;a href="https://occtet.eu" rel="nofollow"&gt;&lt;u&gt;https://occtet.eu&lt;/u&gt;&lt;/a&gt;. For project news and updates, sign up for the&lt;a href="https://occtet.eu/get-engaged/" rel="nofollow"&gt;&lt;u&gt; OCCTET mailing list&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p dir="ltr"&gt;The Eclipse Foundation is also advancing other CRA-focused efforts, including the&amp;nbsp;&lt;a href="https://orcwg.org/" rel="nofollow"&gt;&lt;u&gt;Open Regulatory Compliance (ORC) Working Group&lt;/u&gt;&lt;/a&gt;, which is actively developing community-driven resources and specifications to support CRA implementation across open source ecosystems. To learn more and get involved, visit&amp;nbsp;&lt;a href="http://orcwg.org" rel="nofollow"&gt;&lt;u&gt;orcwg.org&lt;/u&gt;&lt;/a&gt; or explore the&amp;nbsp;&lt;a href="https://github.com/orcwg/cra-hub" rel="nofollow"&gt;&lt;u&gt;CRA Hub on GitHub&lt;/u&gt;&lt;/a&gt;.&amp;nbsp;&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;About the Eclipse Foundation&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;The Eclipse Foundation provides our global community of individuals and organisations with a business-friendly environment for open source software collaboration and innovation. We host the Eclipse IDE, Adoptium, Software Defined Vehicle, Jakarta EE, Open VSX, and over 400 open source projects, including runtimes, tools, registries,&amp;nbsp; specifications, and frameworks for cloud and edge applications, IoT, AI, automotive, systems engineering, open processor designs, and many others. Headquartered in Brussels, Belgium, the Eclipse Foundation is an international non-profit association supported by over 300 members. To learn more, follow us on social media&amp;nbsp;&lt;a href="https://twitter.com/EclipseFdn" rel="nofollow"&gt;&lt;u&gt;@EclipseFdn&lt;/u&gt;&lt;/a&gt;,&amp;nbsp;&lt;a href="https://www.linkedin.com/company/34093/" rel="nofollow"&gt;&lt;u&gt;LinkedIn&lt;/u&gt;&lt;/a&gt;, or visit&amp;nbsp;&lt;a href="http://eclipse.org" rel="nofollow"&gt;&lt;u&gt;eclipse.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Third-party trademarks mentioned are the property of their respective owners.&lt;/p&gt;
+&lt;p class="text-align-center" dir="ltr"&gt;###&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Media contacts:&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;Schwartz Public Relations (Germany)&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Julia Rauch/Marita Bäumer&lt;/p&gt;
+&lt;p dir="ltr"&gt;Sendlinger Straße 42A&lt;/p&gt;
+&lt;p dir="ltr"&gt;80331 Munich&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:EclipseFoundation@schwartzpr.de" rel="nofollow"&gt;EclipseFoundation@schwartzpr.de&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;+49 (89) 211 871 -70/ -62&lt;/p&gt;
+&lt;p dir="ltr"&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;514 Media Ltd&amp;nbsp;(France, Italy, Spain)&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Benoit Simoneau&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:benoit@514-media.com" rel="nofollow"&gt;&lt;u&gt;benoit@514-media.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;M:&amp;nbsp;+44 (0) 7891 920 370&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;Nichols Communications (Global Press Contact)&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Jay Nichols&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:jay@nicholscomm.com" rel="nofollow"&gt;&lt;u&gt;jay@nicholscomm.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;+1 408-772-1551&lt;/p&gt;&lt;/div&gt;
+      </description>
+  <pubDate>Thu, 14 Aug 2025 09:45:00 +0000</pubDate>
+    <dc:creator>Jacob Harris</dc:creator>
+    <guid isPermaLink="false">42513 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>OCX 26 Call for Sponsors: Join Us in Making Open Source a Shared Experience</title>
+  <link>https://newsroom.eclipse.org/news/announcements/ocx-26-call-sponsors-join-us-making-open-source-shared-experience</link>
+  <description>
+&lt;span&gt;OCX 26 Call for Sponsors: Join Us in Making Open Source a Shared Experience&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Jacob Harris&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-07-17T11:10:12-04:00" title="Thursday, July 17, 2025 - 11:10"&gt;Thu, 2025-07-17 11:10&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;Your organisation can play a leading role in making open source a shared experience. Check out Gaël Blondelle's new blog post to find out why you should sponsor OCX26.&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;div class="field field--name-field-news-url field--type-link field--label-above"&gt;
+    &lt;div class="field--label"&gt;URL&lt;/div&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://blogs.eclipse.org/post/gael-blondelle/ocx-26-call-sponsors-join-us-making-open-source-shared-experience"&gt;https://blogs.eclipse.org/post/gael-blondelle/ocx-26-call-sponsors-join-us-maki…&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Thu, 17 Jul 2025 15:10:12 +0000</pubDate>
+    <dc:creator>Jacob Harris</dc:creator>
+    <guid isPermaLink="false">42498 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>Eclipse Open VSX Registry Security Advisory</title>
+  <link>https://newsroom.eclipse.org/news/announcements/eclipse-open-vsx-registry-security-advisory</link>
+  <description>
+&lt;span&gt;Eclipse Open VSX Registry Security Advisory&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Natalia Loungou&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-07-02T12:07:44-04:00" title="Wednesday, July 2, 2025 - 12:07"&gt;Wed, 2025-07-02 12:07&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;A vulnerability in the &lt;a href="https://open-vsx.org/" rel="nofollow"&gt;Eclipse Open VSX Registry&lt;/a&gt;’s automated publishing system could have allowed unauthorized extension uploads. It did not affect existing extensions or admin functions.&lt;/p&gt;
+&lt;p&gt;The issue was reported on May 4, 2025, fully fixed by June 24, and followed by a complete audit. &lt;strong&gt;No evidence of compromise was found&lt;/strong&gt;, but 81 extensions were proactively deactivated as a precaution.&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;div class="field field--name-field-news-url field--type-link field--label-above"&gt;
+    &lt;div class="field--label"&gt;URL&lt;/div&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://blogs.eclipse.org/post/mika%C3%ABl-barbero/eclipse-open-vsx-registry-security-advisory"&gt;https://blogs.eclipse.org/post/mika%C3%ABl-barbero/eclipse-open-vsx-registry-se…&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field--label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field--items"&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/security" hreflang="en"&gt;Security&lt;/a&gt;&lt;/div&gt;
+          &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/open-vsx" hreflang="en"&gt;Open VSX&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+</description>
+  <pubDate>Wed, 02 Jul 2025 16:07:44 +0000</pubDate>
+    <dc:creator>Natalia Loungou</dc:creator>
+    <guid isPermaLink="false">42408 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>Vulnerability in Eclipse Open VSX marketplace extension publication process</title>
+  <link>https://newsroom.eclipse.org/news/announcements/vulnerability-eclipse-open-vsx-marketplace-extension-publication-process</link>
+  <description>
+&lt;span&gt;Vulnerability in Eclipse Open VSX marketplace extension publication process&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Jacob Harris&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-06-27T14:05:47-04:00" title="Friday, June 27, 2025 - 14:05"&gt;Fri, 2025-06-27 14:05&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;We would like to thank the researchers for reporting the issue, reviewing the proposed fixes, and supporting the resolution process, as well as the members of the Eclipse Open VSX team who were involved.&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;div class="field field--name-field-news-url field--type-link field--label-above"&gt;
+    &lt;div class="field--label"&gt;URL&lt;/div&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://blogs.eclipse.org/post/mika%C3%ABl-barbero/vulnerability-eclipse-open-vsx-marketplace-extension-publication-process"&gt;https://blogs.eclipse.org/post/mika%C3%ABl-barbero/vulnerability-eclipse-open-v…&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 27 Jun 2025 18:05:47 +0000</pubDate>
+    <dc:creator>Jacob Harris</dc:creator>
+    <guid isPermaLink="false">42381 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>2025 Annual Eclipse Foundation Community Report</title>
+  <link>https://newsroom.eclipse.org/news/announcements/2025-annual-eclipse-foundation-community-report</link>
+  <description>
+&lt;span&gt;2025 Annual Eclipse Foundation Community Report&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Jacob Harris&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-06-27T09:13:43-04:00" title="Friday, June 27, 2025 - 09:13"&gt;Fri, 2025-06-27 09:13&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;Our annual report highlights the key achievements of the past year, including significant project and industry collaboration milestones, membership growth, and notable community engagement initiatives.&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;div class="field field--name-field-news-url field--type-link field--label-above"&gt;
+    &lt;div class="field--label"&gt;URL&lt;/div&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://www.eclipse.org/org/foundation/reports/2025-annual-report/"&gt;https://www.eclipse.org/org/foundation/reports/2025-annual-report/&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Fri, 27 Jun 2025 13:13:43 +0000</pubDate>
+    <dc:creator>Jacob Harris</dc:creator>
+    <guid isPermaLink="false">42426 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>The Eclipse Foundation’s Jakarta EE Working Group Announces Jakarta EE 11 Release</title>
+  <link>https://newsroom.eclipse.org/news/announcements/eclipse-foundation%E2%80%99s-jakarta-ee-working-group-announces-jakarta-ee-11-release</link>
+  <description>
+&lt;span&gt;The Eclipse Foundation’s Jakarta EE Working Group Announces Jakarta EE 11 Release&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Jacob Harris&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-06-26T05:45:00-04:00" title="Thursday, June 26, 2025 - 05:45"&gt;Thu, 2025-06-26 05:45&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p dir="ltr"&gt;&lt;strong&gt;BRUSSELS - 26 June 2025 -&amp;nbsp;&lt;/strong&gt;&lt;a href="https://jakarta.ee/" rel="nofollow"&gt;&lt;u&gt;Jakarta EE&lt;/u&gt;&lt;/a&gt;, a working group hosted by the&amp;nbsp;&lt;a href="http://www.eclipse.org" rel="nofollow"&gt;&lt;u&gt;Eclipse Foundation&lt;/u&gt;&lt;/a&gt;, one of the world’s largest open source software foundations, today announced the general availability of the&amp;nbsp;&lt;a href="https://jakarta.ee/release/11/" rel="nofollow"&gt;&lt;u&gt;Jakarta EE 11&lt;/u&gt;&lt;/a&gt; Platform, the latest version of its enterprise Java platform. This milestone release builds on previous Core Profile (December 2024) and Web Profile (March 2025) versions and represents a significant advancement in simplifying enterprise Java for cloud native development.&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Jakarta EE 11 focuses on enhancing developer productivity, streamlining testing processes, and aligning with the latest Java LTS release, Java 21. Highlights include modernised Test Compatibility Kits (TCKs), introduction of the Jakarta Data specification, along with major updates to the existing specifications, all designed to support the evolving needs of developers and organisations building mission-critical applications.&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“The renaissance of enterprise Java continues,” said Mike Milinkovich, executive director for the Eclipse Foundation. “Jakarta EE 11 introduces meaningful improvements in performance, testing, and productivity. The combination of innovation along with API stability and compatibility is what enterprise developers are looking for. There were many parties involved in this release, but I would like to recognize the efforts of Microsoft for leading the release and Red Hat for their efforts in modernizing the compatibility testing frameworks.”&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Key Highlights of Jakarta EE 11&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Jakarta Data (new specification)&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Designed to simplify data access and improve developer productivity:&amp;nbsp;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;BasicRepository:&amp;nbsp;A built-in repository supertype for performing basic operations on entities.&lt;/strong&gt;&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;CrudRepository:&amp;nbsp;Facilitates basic CRUD operations, making database interactions more straightforward and less error-prone.&lt;/strong&gt;&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Pagination:&amp;nbsp;Supports both offset and cursor-based pagination.&lt;/strong&gt;&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Query Language:&amp;nbsp;A streamlined language designed to specify the semantics of query methods within Jakarta Data repositories.&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Streamlined Specifications&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Designed to make building applications faster and simpler for developers:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Managed Beans Deprecated:&amp;nbsp;Removed for a simpler and more modern programming model.&lt;/strong&gt;&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;CDI Enhancements:&amp;nbsp;Greater emphasis on Contexts and Dependency Injection (CDI) for consistent application behavior.&lt;/strong&gt;&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Java Records Support:&amp;nbsp;&amp;nbsp;Broader integration to ensure data integrity and reduce boilerplate code&lt;/strong&gt;&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Java SE SecurityManager references removed:&amp;nbsp;In alignment with JEP 411, paving the way for more modern security practices.&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Modernised TCK Framework&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&amp;nbsp;Improves compatibility testing and reduces the barriers to adding new tests as the platform evolves:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Upgraded Tools:&amp;nbsp;&lt;/strong&gt;&amp;nbsp;Moved from Apache Ant and Java Test Harness to JUnit 5 and Apache Maven for enhanced efficiency and relevance.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Streamlined TCK Structure:&amp;nbsp;&lt;/strong&gt;Reduced complexity, making the TCK easier to learn and use.&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Improved Accessibility:&lt;/strong&gt; By updating the TCK to a multi-dependency Maven project, Jakarta EE 11 improves compatibility testing and reduces the barriers to adding new tests as the platform evolves, fostering future innovation.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p dir="ltr"&gt;Jakarta EE 11 supports Java 17 or higher and introduces concurrency enhancements for Java 21, including support for Virtual Threads for improved scalability, reduced overhead, and significant performance gains.&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Early Adoption and Certified Implementations&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&amp;nbsp;Several Jakarta EE Working Group members have already&amp;nbsp;&lt;a href="https://jakarta.ee/compatibility/download/" rel="nofollow"&gt;&lt;u&gt;certified products as compatible with Jakarta EE 11&lt;/u&gt;&lt;/a&gt;, including:&amp;nbsp;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Web Profile&lt;/strong&gt;:&amp;nbsp;&lt;a href="https://glassfish.org/" rel="nofollow"&gt;&lt;u&gt;Eclipse GlassFish&lt;/u&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li dir="ltr"&gt;&lt;strong&gt;Core Profile&lt;/strong&gt;:&amp;nbsp;&lt;a href="https://openliberty.io/" rel="nofollow"&gt;&lt;u&gt;Open Liberty (IBM)&lt;/u&gt;&lt;/a&gt;,&amp;nbsp;&lt;a href="https://www.wildfly.org/" rel="nofollow"&gt;&lt;u&gt;WildFly&lt;/u&gt;&lt;/a&gt;,&amp;nbsp;&lt;a href="https://www.fujitsu.com/jp/products/software/middleware/business-middleware/middleware/applatform/" rel="nofollow"&gt;&lt;u&gt;Fujitsu Software Enterprise Application Platform&lt;/u&gt;&lt;/a&gt;, and&amp;nbsp;&lt;a href="https://www.payara.fish/products/payara-platform-community/" rel="nofollow"&gt;&lt;u&gt;Payara Server Community&lt;/u&gt;&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p dir="ltr"&gt;The list of Jakarta EE 11-compatible implementations and products is expected to grow rapidly after the release.&lt;/p&gt;
+&lt;p dir="ltr"&gt;To connect with the global Jakarta EE community, contribute, or learn more, visit:&amp;nbsp;&lt;a href="https://jakarta.ee/connect/" rel="nofollow"&gt;&lt;u&gt;https://jakarta.ee/connect/&lt;/u&gt;&lt;/a&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Organisations with a strategic interest in enterprise Java are invited to join the Jakarta EE Working Group to participate in shaping the platform's future, marketing programs, and community engagement. Learn more about membership benefits here:&amp;nbsp;&lt;a href="https://jakarta.ee/membership/" rel="nofollow"&gt;&lt;u&gt;https://jakarta.ee/membership/&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Perspectives from Jakarta EE Community Members&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Fujitsu&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;"Jakarta EE 11's alignment with Java SE 21 brings modern programming features, like Records and Pattern Matching, to enterprise Java development, enhancing data-oriented programming," said Shinya Echigo, Head of Application Management Division, Fujitsu."Key improvements include the new Jakarta Data specification and updated Jakarta Concurrency support for Virtual Threads, boosting efficiency and relevance for enterprise Java systems. Fujitsu remains committed to contributing to Jakarta EE technologies within the Eclipse Foundation and will soon support Jakarta EE 11 applications on our products, offering customers enhanced performance and modernized development."&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;IBM&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“The release of Jakarta EE 11 continues its evolution as the platform for cloud native Java innovation. The addition of Jakarta Data, as a new specification that simplifies data access, combined with the adoption of Java Virtual Thread in Jakarta Concurrency, and support for Java 17 and 21, makes this release significant,” said Ian Robinson, CTO, IBM App Runtimes. “The comprehensive rewrite of the TCK is a welcome step that will enable more rapid testing and release cycles going forward. We anticipate full compatibility with Open Liberty and WebSphere Liberty, enabling developers to get started quickly with this important release.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Microsoft&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“Microsoft is proud to have played a pivotal role in the successful release of Jakarta EE 11. This new iteration brings forth the eagerly awaited Jakarta Data specification, updates critical specifications such as Persistence, and prunes legacy specifications to modernize enterprise Java,” said Scott Hunter, Microsoft VP of Product, Azure Developer Experience. “Our collaboration with esteemed partners IBM, Red Hat, and Oracle has been instrumental in supporting Jakarta EE 11 runtimes on Azure, including Azure Kubernetes Service, Azure Red Hat OpenShift, and App Service. We eagerly anticipate continuing our joint efforts to foster innovation and support the enterprise Java community.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Oracle&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“Oracle offers its congratulations and appreciation to the entire Jakarta EE community on the release of Jakarta EE 11,” said Tom Snyder, vice president, Oracle Enterprise Cloud Native Java. “Ongoing enhancements in Jakarta EE, combined with advances in Java SE, provide a bright future for users of enterprise Java technologies. Oracle supports Jakarta EE 10 Core Profile and MicroProfile 6.1 with Helidon 4.1 today and intends to leverage Jakarta EE releases across our WebLogic, Coherence, and Helidon releases. We will continue investing in Jakarta EE for our products and our customers.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;OmniFish&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“OmniFish proudly celebrates the release of Jakarta EE 11, a testament to the vibrant community driving enterprise Java's evolution. This milestone, brimming with innovation, is a shared achievement of the whole Java community. GlassFish, as always, leads the way, embodying the collaborative spirit of Jakarta EE,” said Ondro Mihalyi, Director of OmniFish. “Looking ahead, OmniFish remains committed to GlassFish's continued development as a premier Jakarta EE server, providing exceptional support for its users. We believe in Jakarta EE's pivotal role in the enterprise Java ecosystem and are dedicated to its future. Therefore, we're also working on extending Jakarta EE 11 compatibility to Piranha Cloud, making the powerful Jakarta EE APIs accessible to an even broader range of users.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Payara&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“Jakarta EE 11 marks a transformative milestone in enterprise Java development,” said Steve Millidge, CEO of Payara. “The introduction of specifications like Jakarta Data fundamentally enhances the ability of our customers to build modern, cloud-native applications while maintaining complete backward compatibility with legacy Java EE systems. Our custom Jakarta Data implementation demonstrates Payara's technical leadership and deep commitment to the Jakarta EE ecosystem. Payara Platform Community 7 Alpha already includes comprehensive Jakarta EE 11 support, with our middleware achieving Core Profile certification and full Web Profile and Platform Profile certification planned for upcoming releases. This positions Payara customers at the forefront of enterprise Java innovation, with access to cutting-edge capabilities that directly address today's most demanding application requirements.”&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Primeton&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;“Congratulations on the launch of Jakarta EE 11, a result of collaborative efforts by all members! As a member of the Jakarta EE Specification Committee, Primeton is proud to have contributed significantly to this milestone,” said Jun Qian, Chief Technology Director of Primeton. “As a leading software platform provider in China, Primeton recognizes the significance of Jakarta EE for the industry. The inclusion of asynchronous microservices and data specification extensions in Jakarta EE 11 is pivotal for agile data application development. We are set to showcase the new features of Jakarta EE 11 to our clients and encourage their use in projects. As the founder of the Jakarta EE Community in China, Primeton is committed to fostering the adoption and application of Jakarta EE 11 specifications throughout the country.”&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;About the Eclipse Foundation&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;The Eclipse Foundation provides our global community of individuals and organisations with a business-friendly environment for open source software collaboration and innovation. We host the Eclipse IDE, Adoptium, Software Defined Vehicle, Jakarta EE, and over 420 open source projects, including runtimes, tools, specifications, and frameworks for cloud and embedded applications, IoT, AI, automotive, systems engineering, open processor designs, and many others. Headquartered in Brussels, Belgium, the Eclipse Foundation is an international non-profit association supported by over 385 members. To learn more, follow us on social media&amp;nbsp;&lt;a href="https://twitter.com/EclipseFdn" rel="nofollow"&gt;&lt;u&gt;@EclipseFdn&lt;/u&gt;&lt;/a&gt;,&amp;nbsp;&lt;a href="https://www.linkedin.com/company/34093/" rel="nofollow"&gt;&lt;u&gt;LinkedIn&lt;/u&gt;&lt;/a&gt;, or visit&amp;nbsp;&lt;a href="http://eclipse.org" rel="nofollow"&gt;&lt;u&gt;eclipse.org&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p dir="ltr"&gt;Third-party trademarks mentioned are the property of their respective owners.&lt;/p&gt;
+&lt;p class="text-align-center" dir="ltr"&gt;###&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Media contacts:&lt;/strong&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;Schwartz Public Relations (Germany)&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Julia Rauch/Marita Bäumer&lt;/p&gt;
+&lt;p dir="ltr"&gt;Sendlinger Straße 42A&lt;/p&gt;
+&lt;p dir="ltr"&gt;80331 Munich&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:EclipseFoundation@schwartzpr.de" rel="nofollow"&gt;EclipseFoundation@schwartzpr.de&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;+49 (89) 211 871 -70/ -62&lt;/p&gt;
+&lt;p dir="ltr"&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;514 Media Ltd&amp;nbsp;(France, Italy, Spain)&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Benoit Simoneau&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:benoit@514-media.com" rel="nofollow"&gt;&lt;u&gt;benoit@514-media.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;M:&amp;nbsp;+44 (0) 7891 920 370&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;u&gt;Nichols Communications (Global Press Contact)&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/u&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;Jay Nichols&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;a href="mailto:jay@nicholscomm.com" rel="nofollow"&gt;&lt;u&gt;jay@nicholscomm.com&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p dir="ltr"&gt;+1 408-772-1551&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;div class="field field--name-field-tags field--type-entity-reference field--label-above"&gt;
+    &lt;div class="field--label"&gt;Tags&lt;/div&gt;
+          &lt;div class="field--items"&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/jakarta-ee-11" hreflang="en"&gt;jakarta ee 11&lt;/a&gt;&lt;/div&gt;
+          &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/jakarta-ee" hreflang="en"&gt;Jakarta EE&lt;/a&gt;&lt;/div&gt;
+          &lt;div class="field--item"&gt;&lt;a href="https://newsroom.eclipse.org/tags/cloud-native-java" hreflang="en"&gt;cloud native java&lt;/a&gt;&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+</description>
+  <pubDate>Thu, 26 Jun 2025 09:45:00 +0000</pubDate>
+    <dc:creator>Jacob Harris</dc:creator>
+    <guid isPermaLink="false">42318 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>Automotive industry signs Memorandum of Understanding for joint software development based on open source</title>
+  <link>https://newsroom.eclipse.org/news/announcements/automotive-industry-signs-memorandum-understanding-joint-software-development</link>
+  <description>
+&lt;span&gt;Automotive industry signs Memorandum of Understanding for joint software development based on open source&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Jacob Harris&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-06-24T15:11:37-04:00" title="Tuesday, June 24, 2025 - 15:11"&gt;Tue, 2025-06-24 15:11&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;This initiative is hosted by the Eclipse Foundation under the Eclipse S-CORE project, fostering an open and interoperable ecosystem for the entire automotive industry.&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;div class="field field--name-field-news-url field--type-link field--label-above"&gt;
+    &lt;div class="field--label"&gt;URL&lt;/div&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://www.vda.de/en/press/press-releases/2025/250624_PM_Automotive_industry_signs_Memorandum_of_Understanding"&gt;https://www.vda.de/en/press/press-releases/2025/250624_PM_Automotive_industry_s…&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Tue, 24 Jun 2025 19:11:37 +0000</pubDate>
+    <dc:creator>Jacob Harris</dc:creator>
+    <guid isPermaLink="false">42315 at https://newsroom.eclipse.org</guid>
+    </item>
+<item>
+  <title>Take the Jakarta EE Content Preferences Survey</title>
+  <link>https://newsroom.eclipse.org/news/announcements/take-jakarta-ee-content-preferences-survey</link>
+  <description>
+&lt;span&gt;Take the Jakarta EE Content Preferences Survey&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;Jacob Harris&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2025-06-23T14:40:05-04:00" title="Monday, June 23, 2025 - 14:40"&gt;Mon, 2025-06-23 14:40&lt;/time&gt;
+&lt;/span&gt;
+
+            &lt;div class="field field--name-body field--type-text-with-summary field--label-hidden field--item"&gt;&lt;p&gt;What Jakarta EE content do you want to see more of? Take our &lt;strong&gt;content preferences survey&lt;/strong&gt; to incluence what we create next: tutorials, live sessions, blogs, documentation, and more.&lt;br&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;
+      
+  &lt;div class="field field--name-field-news-url field--type-link field--label-above"&gt;
+    &lt;div class="field--label"&gt;URL&lt;/div&gt;
+              &lt;div class="field--item"&gt;&lt;a href="https://www.surveymonkey.com/r/LQXVR8T"&gt;https://www.surveymonkey.com/r/LQXVR8T&lt;/a&gt;&lt;/div&gt;
+          &lt;/div&gt;
+</description>
+  <pubDate>Mon, 23 Jun 2025 18:40:05 +0000</pubDate>
+    <dc:creator>Jacob Harris</dc:creator>
+    <guid isPermaLink="false">42312 at https://newsroom.eclipse.org</guid>
+    </item>
+
+  </channel>
+</rss>

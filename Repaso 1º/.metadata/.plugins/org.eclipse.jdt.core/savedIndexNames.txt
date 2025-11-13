@@ -1,0 +1,4 @@
+INDEX VERSION 1.131+C:\Users\Mounir Belmahdi\Desktop\2º DAM\ACCESO A DATOS\1º TRIMESTRE\Repaso 1º\.metadata\.plugins\org.eclipse.jdt.core
+4203933513.index
+2375409631.index
+345804389.index
